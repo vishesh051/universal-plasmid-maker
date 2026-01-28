@@ -1,0 +1,2 @@
+EcoRI_removed : True
+Plasmid_created : True
